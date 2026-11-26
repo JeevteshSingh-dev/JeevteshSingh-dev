@@ -49,6 +49,7 @@ Chandigarh University | 2025
 
 ### 📫 Connect With Me
 
+- Gmail: officialjeevteshsingh@gmail.com
 - LinkedIn: https://linkedin.com/in/jeevtesh-singh-37091b2aa
 - GitHub: https://github.com/JeevteshSingh-dev
 
